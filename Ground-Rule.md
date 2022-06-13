@@ -16,9 +16,11 @@
 
 ## commit message
 ```
-[sally4405/issue-tracker/#issue] Feat: title
+Feat: title
 
 - content
+
+sally4405/issue-tracker/#issue
 ```
 
 * `Feat` 새로운 기능을 추가할 경우 
